@@ -1,0 +1,6 @@
+com\example\music\Service\MusicEventService.class
+com\example\music\Controller\MusicEventController.class
+com\example\music\DAO\MusicEventDAO.class
+com\example\music\Model\MusicEvent.class
+com\example\music\Repository\MusicEventRepository.class
+com\example\music\MusicApplication.class
