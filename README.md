@@ -1,4 +1,4 @@
-﻿# Music_Management
+﻿# Music_Management_System
 <img width="1920" height="1080" alt="Screenshot 2026-12-05 121013" src="https://github.com/user-attachments/assets/6ebcb9d6-7849-45ba-94b1-fc3894e38a0b" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-05 115123" src="https://github.com/user-attachments/assets/87bbca20-9809-4857-a1c2-64e0e331993e" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-05 114949" src="https://github.com/user-attachments/assets/b4fc5802-934d-49f6-aa43-5d3425d47df0" />
